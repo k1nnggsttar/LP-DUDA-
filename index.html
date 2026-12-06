@@ -467,7 +467,7 @@ footer .dev:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
 <script>
 /* Inscrição: o botão vira a chave da abertura, ela entra na fechadura, gira, a porta abre e leva para o pagamento. */
 (() => {
-  const CHECKOUT_URL = 'https://checkout.infinitepay.io/marialopesterapeuta/ywa1d3NB8s'; // link de pagamento da InfinitePay
+  const CHECKOUT_URL = 'https://checkout.infinitepay.io/marialopesterapeuta/NU5UgT5Lh8'; // link de pagamento da InfinitePay
 
   const css = `
   #portal{position:fixed;inset:0;z-index:100;perspective:1800px;overflow:hidden}
@@ -813,7 +813,7 @@ footer .dev:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
 <script>
 /* Agradecimento: depois do pagamento, a InfinitePay devolve a pessoa para cá com os dados da transação na URL; a página reconhece e agradece. */
 (() => {
-  const FORM_URL = 'https://forms.gle/AnWQmhfMwCZayXu79'; // formulário que vinha depois do pagamento
+  const FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdBLepvtQ3KqBTjIUccowHcUBBSqd2fZu4JlBad1BoAMAN6vA/viewform'; // formulário que vinha depois do pagamento
   const q = new URLSearchParams(location.search);
   const paid = q.has('transaction_nsu') || q.has('receipt_url') || q.has('order_nsu') || q.has('obrigado');
   if (!paid) return;
